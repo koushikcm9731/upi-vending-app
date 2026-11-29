@@ -9,10 +9,10 @@ import { logger } from "./lib/logger";
 
 const app: Express = express();
 const products = [
-  { id: "lays-classic", name: "Lays Classic", price: 1, slot: 1, stock: 10 },
-  { id: "kurkure-masala", name: "Kurkure Masala", price: 1, slot: 2, stock: 10 },
-  { id: "oreo-biscuit", name: "Oreo Biscuit", price: 1, slot: 3, stock: 10 },
-  { id: "coca-cola-250ml", name: "Coca-Cola 250ml", price: 1, slot: 4, stock: 10 },
+  { id: "lays", name: "Lays ", price: 5, slot: 1, stock: 10 },
+  { id: "kurkure", name: "Kurkure ", price: 5, slot: 2, stock: 10 },
+  { id: "oreo-biscuit", name: "Oreo Biscuit", price: 10, slot: 3, stock: 10 },
+  { id: "50-50 buscuit", name: "50-50 buscuit", price: 10, slot: 4, stock: 10 },
 ];
 const orders: Record<string, any> = {};
 const pendingDispense: Record<string, any[]> = {};
