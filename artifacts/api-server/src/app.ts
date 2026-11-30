@@ -12,7 +12,7 @@ const products = [
   { id: "lays", name: "Lays ", price: 5, slot: 1, stock: 10 },
   { id: "kurkure", name: "Kurkure ", price: 5, slot: 2, stock: 10 },
   { id: "oreo-biscuit", name: "Oreo Biscuit", price: 10, slot: 3, stock: 10 },
-  { id: "50-50 biscuit", name: "50-50 biscuit", price: 10, slot: 4, stock: 10 },
+  { id: "50-50 biscuit", name: "50-50 Biscuit", price: 10, slot: 4, stock: 10 },
 ];
 const orders: Record<string, any> = {};
 const pendingDispense: Record<string, any[]> = {};
